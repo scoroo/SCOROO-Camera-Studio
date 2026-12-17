@@ -1,10 +1,21 @@
-﻿SCOROO Camera Studio  |  v0.2.9 Beta  |  Windows x64
+﻿SCOROO Camera Studio  |  v0.3.0 Beta  |  Windows x64
 تطوير scoroo  •  العربية أولاً  •  English instructions below
 
 العربية — دليل الاستخدام
 
+الجديد في الإصدار التجريبي
+• زر «تصفح» يفتح نافذة ويندوز لاختيار مجلد الحلبات أو مجلد حلبة واحدة. اختر التخطيط الصحيح.
+• عند استخدام مسار خاص يُفعّل إنشاء ai\fast_lane.ai تلقائياً إن كان مفقوداً. أزل العلامة لحفظ الكاميرات فقط.
+• استبدال خط موجود اختياري. نسخته الاحتياطية في ai\SCOROO_Backups. للاسترجاع اختر التاريخ واضغط «استعادة خط القيادة».
+• لاستعادة حالة عدم وجود خط، أغلق اللعبة وانقل الملف الذي أنشأه البرنامج خارج مجلد ai بعد التحقق من التخطيط.
+• إذا لم يوجد خط قيادة وأردت تعديل كاميرات موجودة، ارسم مسارك، واضغط إنهاء وتوزيع ثم تحميل الكاميرات المحفوظة.
+• تعديل مواقع مجموعة مقروءة يحافظ على إعداداتها الأخرى. إعادة التوزيع تستبدلها بمجموعة جديدة.
+• نسخ المجموعات المرقمة محفوظة في مجلدات مستقلة داخل data\SCOROO_Backups. استعادة الكاميرات مستقلة عن خط القيادة.
+• افحص المسار أولاً في جلسة فردية. قد تختلف الانتقالات خصوصاً في المسارات المفتوحة والمتقاطعة.
+  قد تحتاج المسارات المفتوحة إلى إعدادات بداية ونهاية في الحلبة. البرنامج لا يعدّل تلك الإعدادات.
+
 ١. التشغيل واختيار الحلبة
-فك ضغط الحزمة في مجلد مستقل وشغّل SCOROO_Camera_Studio_0.2.9.exe.
+فك ضغط الحزمة في مجلد مستقل وشغّل SCOROO_Camera_Studio_0.3.0.exe.
 اترك النافذة السوداء مفتوحة. تظهر الواجهة في متصفحك وتعمل محلياً دون إنترنت.
 إذا لم تفتح تلقائياً، انسخ الرابط الكامل الذي يبدأ بـ http://127.0.0.1 من النافذة إلى المتصفح.
 يمكنك تبديل اللغة والثيم من أعلى الصفحة. يحفظ البرنامج اختيارك تلقائياً.
@@ -14,12 +25,12 @@ E:\SteamLibrary\steamapps\common\assettocorsa\content\tracks
 اضغط «بحث عن الحلبات»، ثم اختر الحلبة والتخطيط الذي ستستخدمه داخل اللعبة.
 
 ٢. اختر طريقة العمل
-لتركيب كاميرات في اللعبة، اختر «خط الحلبة». تأكد أن الخط الأزرق يطابق الطريق.
-ينشئ الاستوديو توزيعاً جديداً ولا يحمّل مواقع الكاميرات القديمة.
-يتطلب التثبيت المباشر ملف ai\fast_lane.ai صالحاً بالإصدار 7 في التخطيط المحدد.
+إذا توفر «خط الحلبة» يمكنك اختياره. تأكد أن الخط الأزرق يطابق الطريق.
+عند توفر خط قيادة يحاول البرنامج تحميل مواقع الكاميرات من المجموعة المحددة. يمكنك اختيار cameras_1.ini وغيرها.
+يدعم التصدير المسارات المرسومة والمسجلة والمشاريع المستوردة حتى دون ملف fast_lane.ai.
 
-لرسم مسار درفت خاص، اختر «قيادة» أو «رسم بالنقر». تتيح هذه المسارات المعاينة
-وحفظ المشروع فقط. لا ينشئ البرنامج ملف قيادة AI أو ملف ترافيك.
+لإنشاء مسار درفت خاص اختر القيادة أو الرسم. اضغط حفظ في الحلبة مباشرة بعد تحديد المسار أو بعد التوزيع.
+إنشاء fast_lane.ai تجريبي. يقدّر البرنامج عرض الطريق والسرعات، ولا ينشئ ترافيك أو يضبط قيادة المنافسين.
 
 ٣. القيادة والرسم
 • القيادة — انقر لوضع السيارة. اسحب الدائرة الخضراء أمامها لضبط الاتجاه قبل الانطلاق
@@ -46,12 +57,12 @@ E:\SteamLibrary\steamapps\common\assettocorsa\content\tracks
 
 ٥. حفظ المشروع أو تثبيت الكاميرات
 «حفظ مشروع» ينزّل SCOROO_Path.json عبر المتصفح. اختر التخطيط نفسه ثم «فتح مشروع» لاستكمال العمل.
-إذا أضفت صورة يدوية وطابقتها، تُضمّن في الملف عند مشاركته. المشاريع المفتوحة من JSON للمعاينة فقط.
-إذا كان زر «حفظ في الحلبة» معطلاً، احفظ مشروعك أولاً ثم اختر «خط الحلبة» إذا كان متاحاً.
-بدء مسار جديد يلغي التعديلات غير المحفوظة ولا يحوّل المسار الخاص إلى خط قيادة أصلي.
+إذا أضفت صورة يدوية وطابقتها، تُضمّن في الملف عند مشاركته.
+بعد فتح المشروع تأكد من التخطيط ومواقع الكاميرات ثم اختر «حفظ في الحلبة».
+احفظ مشروعك قبل تغيير الحلبة أو إعادة التوزيع.
 
 للتثبيت، أغلق جلسة القيادة، واضغط «حفظ في الحلبة» وتحقق من مسار الملف قبل التأكيد.
-يكتب البرنامج data\cameras.ini ويترك مجموعات الكاميرات المرقمة دون تغيير.
+يتحقق البرنامج من الملف بعد الكتابة. تأكد من اسم المجموعة والتخطيط في رسالة التأكيد.
 جرّب مجموعة SCOROO TV في الإعادة. بعض الحلبات المعبأة في data.acd قد تتجاهل الملف الخارجي.
 
 ٦. استعادة الكاميرات
@@ -64,8 +75,18 @@ data\SCOROO_Backups
 
 ENGLISH — USER GUIDE
 
+Beta changes
+• Browse opens the Windows folder picker. Select a collection, a track folder or its layout, then verify the destination.
+• Custom routes default to creating ai\fast_lane.ai if missing. Uncheck this option to install only cameras.
+• Replacing an existing AI line is opt-in. Use Restore driving line for backups stored under ai\SCOROO_Backups.
+• If no line existed before, close the game and move the newly created file outside ai to undo its creation.
+• Without a driving line, draw a path and select Finish & generate, then Load saved cameras to edit existing positions.
+• Moving existing cameras preserves their other settings. Regenerating replaces the set with new settings.
+• Numbered sets have separate subfolders under data\SCOROO_Backups. Camera and AI backups are independent.
+• Test offline first. Switching may differ on open routes and crossings. The studio does not configure start or finish gates.
+
 1. Start the studio
-Extract the ZIP to its own folder and run SCOROO_Camera_Studio_0.2.9.exe.
+Extract the ZIP to its own folder and run SCOROO_Camera_Studio_0.3.0.exe.
 Keep the console window open. The interface runs locally in your browser and works offline.
 If the browser does not open, copy the full http://127.0.0.1 address from the console.
 Select English at the top. The studio remembers your language and Light or Dark theme.
@@ -75,12 +96,12 @@ E:\SteamLibrary\steamapps\common\assettocorsa\content\tracks
 Click Scan tracks. Choose the same track and layout you intend to use in Assetto Corsa.
 
 2. Choose a workflow
-To install cameras, select Track line. Check that the blue line follows the correct road.
-The studio generates a new layout without loading the positions of existing cameras.
-Direct installation requires a valid version 7 ai\fast_lane.ai in the selected layout.
+If available, select Track line and check that the blue line follows the road.
+With a driving line present the studio tries to load existing positions. Select cameras.ini or an existing numbered set.
+You can also install cameras from drawn, driven and imported paths without fast_lane.ai.
 
-For a custom drift route, choose Drive or Draw. Custom paths support preview and project
-export only. The studio does not generate AI or traffic files.
+For a custom route choose Drive or Draw. Install on track can finish the route and generate cameras in one step.
+Experimental AI export estimates widths and speeds. It does not create traffic or tune AI opponents.
 
 3. Drive or draw
 • Drive — Click to place the car. Drag the green handle in front of it to turn it before
@@ -109,12 +130,12 @@ The overhead preview is approximate. Check actual camera angles and obstructions
 5. Save a project or install cameras
 Save project downloads SCOROO_Path.json through your browser. Select the same layout and
 click Open project to resume. An aligned custom image is included when you share the file.
-Projects opened from JSON are preview-only. If Install on track is disabled, save your project
-first, then select Track line if available. Starting a new path discards unsaved edits and
-does not convert a custom route into the original driving line.
+After opening a JSON project, check the layout and camera positions and select Install on track.
+Starting a new path discards unsaved changes. Save a project before switching paths.
+
 
 End the driving session, click Install on track and verify the destination before confirming.
-The studio writes data\cameras.ini and leaves numbered camera sets unchanged.
+The studio verifies the selected camera file after writing. Check the layout and set name at confirmation.
 Try SCOROO TV in replay. Some tracks using packed data.acd may ignore external files.
 
 6. Restore cameras

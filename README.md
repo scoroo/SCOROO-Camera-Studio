@@ -1,27 +1,35 @@
 # SCOROO Camera Studio
 
-**v0.2.9 Beta · Windows x64 · العربية / English · Offline**
+**v0.3.0 Beta · Windows x64 · العربية / English · Offline**
 
-[تحميل البرنامج مع دليل الاستخدام · Download ZIP](https://raw.githubusercontent.com/scoroo/SCOROO-Camera-Studio/main/SCOROO_Camera_Studio_v0.2.9_Portable_AR_EN.zip)　|　[دليل الاستخدام · User guide](README.txt)
+[تحميل البرنامج مع الدليل · Download ZIP](https://raw.githubusercontent.com/scoroo/SCOROO-Camera-Studio/main/SCOROO_Camera_Studio_v0.3.0_Portable_AR_EN.zip)　|　[دليل الاستخدام · User guide](README.txt)
 
 ## صمّم كاميرات الإعادة في أسيتو كورسا
 
-فك الضغط وشغّل `SCOROO_Camera_Studio_0.2.9.exe` واترك النافذة السوداء مفتوحة. تعمل الواجهة في متصفحك محلياً. اختر مجلد `content/tracks` ثم الحلبة والتخطيط.
+فك الضغط وشغّل `SCOROO_Camera_Studio_0.3.0.exe` واترك النافذة السوداء مفتوحة. تعمل الواجهة محلياً في متصفحك.
 
-- استخدم **خط الحلبة** لتوزيع الكاميرات، واسحب أرقامها لتعديل مواقعها وراجع الانتقالات بالمحاكاة.
-- اعرض الحلبة من أعلى باستخدام **Satellite** من ملفات KN5 المدعومة.
-- ارسم مسار الدرفت بالنقر أو قد السيارة الافتراضية، واحفظ المشروع بصيغة JSON.
+1. اضغط **تصفح** واختر مجلد الحلبات أو مجلد حلبة واحدة، ثم تحقق من التخطيط.
+2. عدّل مواقع الكاميرات المحفوظة أو أنشئ توزيعاً جديداً. يمكنك اختيار المجموعة الأساسية أو مجموعة مرقّمة مثل `cameras_1.ini`.
+3. اعرض الحلبة في وضع **Satellite**، وارسم المسار بالنقر أو قد السيارة الافتراضية. راجع الانتقالات في المحاكاة.
+4. استخدم **حفظ مشروع** لتنزيل ملف JSON أو **حفظ في الحلبة** لكتابة ملفات اللعبة. راجع المسارات في نافذة التأكيد.
 
-**قبل التثبيت** يتطلب الحفظ المباشر خط الحلبة الأصلي `ai/fast_lane.ai` بالإصدار 7. المسارات الخاصة والمشاريع المستوردة للمعاينة وحفظ المشروع فقط. يحفظ البرنامج نسخة احتياطية من ملف الكاميرات الموجود قبل استبداله. راجع زوايا التصوير داخل اللعبة.
+**جديد في هذا الإصدار** يمكنك حفظ الكاميرات حتى عند غياب خط القيادة. عند استخدام مسار خاص أو مشروع مستورد، يكون إنشاء `ai/fast_lane.ai` مفعّلاً تلقائياً إذا كان الملف مفقوداً. أزل علامة الاختيار لحفظ الكاميرات وحدها. استبدال خط موجود اختياري.
+
+**تنبيه** توليد خط القيادة تجريبي ويستخدم تقديرات للعرض والسرعة. اختبر الانتقالات داخل اللعبة خصوصاً في المسارات المفتوحة والمتقاطعة. يحفظ البرنامج نسخ الكاميرات في `data/SCOROO_Backups` ونسخ خط القيادة في `ai/SCOROO_Backups` قبل الاستبدال.
 
 ## Quick start
 
-Extract the ZIP, run the EXE and leave the console open. The interface opens locally in your browser. Choose English, select your `content/tracks` folder, scan and pick a layout.
+Extract the ZIP, run `SCOROO_Camera_Studio_0.3.0.exe` and leave the console open. The interface runs locally in your browser.
 
-Use **Track line** to generate cameras. Drag the numbered markers, adjust height and preview transitions. **Satellite** renders supported KN5 models from above. Draw or drive a custom route for preview and JSON export.
+1. Select **English** and **Browse**. Choose a tracks folder or a single track and check the layout.
+2. Edit existing camera positions or generate a new set. Select the main file or a numbered set such as `cameras_1.ini`.
+3. Use **Satellite** for an overhead view of supported KN5 models. Draw or drive a route and preview transitions.
+4. Choose **Save project** to download JSON or **Install on track** to write game files. Check the destination paths before confirming.
 
-**Install on track** requires the original version 7 `ai/fast_lane.ai`. Imported projects and custom routes are preview-only. Installation backs up an existing `data/cameras.ini` under `data/SCOROO_Backups` before replacement. Check visibility and transitions in replay.
+**New in v0.3.0** Camera installation works without an existing driving line. For custom routes and imported projects, creation of a missing `ai/fast_lane.ai` is enabled by default. Uncheck it to install cameras only. Replacing an existing line is opt-in.
 
-ZIP SHA-256 `467d0dcc8d71d161c432c767d71bc6f50f0fde2b48bc711cb4e0e9f0ef2a0c15`
+**Beta note** Generated lines use estimated widths and speeds. Test camera switching in the game, especially on open or crossing routes. Existing files are backed up separately in `data/SCOROO_Backups` and `ai/SCOROO_Backups` before replacement.
 
-![SCOROO Camera Studio promotional poster](SCOROO_Camera_Studio_Poster.png)
+ZIP SHA-256 `871c0ffb0c04a4101f024235baf459cd4e3a64bfec4591b343c3ea96380027de`
+
+![SCOROO Camera Studio v0.3.0](SCOROO_Camera_Studio_Poster.png)
